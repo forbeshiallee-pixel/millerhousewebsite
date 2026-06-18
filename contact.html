@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact Us — Miller House School</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+</head>
+<body>
+<aside class="sidebar" id="sidebar">
+  <div class="sidebar-logo"><div class="logo-svg-wrap"><span class="logo-wordmark-main">Miller House</span><span class="logo-wordmark-sub">School</span></div></div>
+  <nav class="sidebar-nav">
+    <div class="nav-section-label">Main</div>
+    <a href="index.html" class="nav-item"><i class="fas fa-house"></i><span>Home</span></a>
+    <a href="about.html" class="nav-item"><i class="fas fa-school"></i><span>About Us</span></a>
+    <div class="nav-section-label">Our Approach</div>
+    <a href="support.html" class="nav-item"><i class="fas fa-heart-pulse"></i><span>Support &amp; Therapy</span></a>
+    <a href="curriculum.html" class="nav-item"><i class="fas fa-book-open"></i><span>Curriculum</span></a>
+    <a href="safeguarding.html" class="nav-item"><i class="fas fa-shield-halved"></i><span>Safeguarding</span></a>
+    <div class="nav-section-label">Families</div>
+    <a href="admissions.html" class="nav-item"><i class="fas fa-user-plus"></i><span>Admissions</span></a>
+    <a href="contact.html" class="nav-item active"><i class="fas fa-envelope"></i><span>Contact Us</span></a>
+  </nav>
+  <div class="sidebar-footer"><p class="sidebar-footer-text">Part of <strong>Acorn Education</strong></p><div class="social-links"><a href="https://www.facebook.com/AcornEducationandCare" target="_blank"><i class="fab fa-facebook-f"></i></a><a href="https://www.youtube.com/user/AcornCare" target="_blank"><i class="fab fa-youtube"></i></a><a href="https://uk.linkedin.com/company/acorn-education-and-care" target="_blank"><i class="fab fa-linkedin-in"></i></a></div><p class="made-by">Made with care by <a href="#" target="_blank">Hiallee</a></p></div>
+</aside>
+<button class="mobile-toggle" id="mobileToggle"><i class="fas fa-bars"></i></button>
+
+<main class="main-content">
+
+  <section class="page-hero">
+    <div class="page-hero-inner">
+      <div class="breadcrumb"><a href="index.html">Home</a> <i class="fas fa-chevron-right"></i> Contact Us</div>
+      <div class="eyebrow">Get in Touch</div>
+      <h1>Contact Miller House School</h1>
+      <p class="page-hero-sub">We'd love to hear from you — whether you're a parent, carer, professional or just want to find out more</p>
+    </div>
+  </section>
+
+  <section class="section section-white">
+    <div class="contact-layout">
+
+      <!-- FORM -->
+      <div class="contact-form-wrapper">
+        <div class="eyebrow">Send a Message</div>
+        <h2>How Can We Help?</h2>
+
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="firstName">First Name *</label>
+              <input type="text" id="firstName" name="firstName" placeholder="Jane" required/>
+            </div>
+            <div class="form-group">
+              <label for="lastName">Last Name *</label>
+              <input type="text" id="lastName" name="lastName" placeholder="Smith" required/>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address *</label>
+            <input type="email" id="email" name="email" placeholder="jane@example.com" required/>
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" placeholder="e.g. 07700 900000"/>
+          </div>
+          <div class="form-group">
+            <label for="role">I am a… *</label>
+            <select id="role" name="role" required>
+              <option value="" disabled selected>Please select</option>
+              <option>Parent / Carer</option>
+              <option>Local Authority / SEND Professional</option>
+              <option>School / Education Setting</option>
+              <option>Prospective Staff Member</option>
+              <option>General Enquiry</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Your Message *</label>
+            <textarea id="message" name="message" rows="6" placeholder="Tell us how we can help…" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-navy btn-full btn-lg" id="submitBtn">
+            <i class="fas fa-paper-plane"></i> Send Message
+          </button>
+          <p class="form-note">We aim to respond within one working day. Your information will never be shared with third parties.</p>
+        </form>
+
+        <div class="form-success" id="formSuccess">
+          <i class="fas fa-circle-check"></i>
+          <h3>Message Received!</h3>
+          <p>Thank you for getting in touch. A member of our team will be in contact with you very soon.</p>
+          <a href="index.html" class="btn btn-navy" style="margin-top:20px;"><i class="fas fa-house"></i> Back to Home</a>
+        </div>
+      </div>
+
+      <!-- INFO PANEL -->
+      <div class="contact-info-wrapper">
+        <div class="eyebrow" style="color:var(--gold);">Our Details</div>
+        <h2>Find Us</h2>
+
+        <div class="contact-detail">
+          <div class="contact-detail-icon"><i class="fas fa-map-marker-alt"></i></div>
+          <div>
+            <strong>Address</strong>
+            <p>58 Stoneygate Road<br/>Leicester<br/>LE2 2BN</p>
+          </div>
+        </div>
+        <div class="contact-detail">
+          <div class="contact-detail-icon"><i class="fas fa-phone"></i></div>
+          <div>
+            <strong>Telephone</strong>
+            <p><a href="tel:01162081368">0116 2081368</a></p>
+          </div>
+        </div>
+        <div class="contact-detail">
+          <div class="contact-detail-icon"><i class="fas fa-envelope"></i></div>
+          <div>
+            <strong>Email</strong>
+            <p><a href="mailto:info@millerhouseschool.co.uk">info@millerhouseschool.co.uk</a></p>
+          </div>
+        </div>
+        <div class="contact-detail">
+          <div class="contact-detail-icon"><i class="fas fa-clock"></i></div>
+          <div>
+            <strong>School Hours</strong>
+            <p>Monday – Friday<br/>8:30am – 4:00pm</p>
+          </div>
+        </div>
+
+        <div class="map-wrap">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2418.562!2d-1.1201!3d52.6195!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4877617f1a36e9d5%3A0x0!2s58+Stoneygate+Rd%2C+Leicester+LE2+2BN!5e0!3m2!1sen!2suk!4v1"
+            width="100%" height="200" style="border:0;" allowfullscreen="" loading="lazy">
+          </iframe>
+        </div>
+
+        <div class="social-section">
+          <strong>Follow Acorn Education</strong>
+          <div class="social-btns">
+            <a href="https://www.facebook.com/AcornEducationandCare" target="_blank" class="social-btn social-fb"><i class="fab fa-facebook-f"></i> Facebook</a>
+            <a href="https://www.youtube.com/user/AcornCare" target="_blank" class="social-btn social-yt"><i class="fab fa-youtube"></i> YouTube</a>
+            <a href="https://uk.linkedin.com/company/acorn-education-and-care" target="_blank" class="social-btn social-li"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© 2026 Miller House School · Part of <a href="https://www.acorneducationandcare.co.uk/" target="_blank">Acorn Education</a> &amp; Outcomes First Group</p>
+    <div class="footer-links"><a href="#">Privacy Policy</a><a href="#">Cookie Policy</a><a href="#">Terms &amp; Conditions</a></div>
+    <p class="footer-credit">Made with care by <a href="#" target="_blank">Hiallee</a></p>
+  </footer>
+
+</main>
+<script src="main.js"></script>
+</body>
+</html>
